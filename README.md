@@ -300,7 +300,7 @@ Pastikan Python versi 3.10 atau lebih baru sudah terpasang.
 
 ```bash
 
-git clone https://github.com/YannSipemalas/robot-kinematics.git
+git clone https://github.com/twselff/robot-kinematics.git
 
 cd robot-kinematics
 
